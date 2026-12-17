@@ -1,8 +1,6 @@
 # Essentials
 
-Meine persönliche Software-Sammlung.
-
-**[Fast Setup](FASTSETUP.md)**
+## ⚡ [Fast Setup](FASTSETUP.md)
 
 ## Programme
 

@@ -6,7 +6,7 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
 
 1. Software-Liste (Programme, alphabetisch nach ABC sortieren)
 2. „Fast Setup“ in eigener Datei `FASTSETUP.md` (mit H1-Überschrift „Fast Setup“)
-   - In der `README.md` oben (direkt unter dem Einleitungstext) als Link `**[Fast Setup](FASTSETUP.md)**` verlinken, nicht als Abschnitt in der README führen
+   - In der `README.md` oben direkt unter dem Titel als auffällige H2-Überschrift `## ⚡ [Fast Setup](FASTSETUP.md)` verlinken (nicht als unauffälligen Fließtext-Link), nicht als Abschnitt in der README führen. Kein weiterer Einleitungstext unter dem Titel.
    - In der `FASTSETUP.md` oben zurück zur `README.md` verlinken (`[← Zurück zu Essentials](README.md)`)
    - Darunter H2-Überschriften pro Kategorie (z. B. `PC`, `MacBook`, `Android` oder andere sinnvolle Kategorien)
    - Kategorien erst anlegen/befüllen, wenn dort wirklich Inhalte eingetragen werden
