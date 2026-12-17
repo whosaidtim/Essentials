@@ -1,6 +1,6 @@
 # Essentials
 
-<p><big>⚡ <a href="FASTSETUP.md"><strong>Fast Setup</strong></a></big></p>
+<p>⚡ <a href="FASTSETUP.md"><strong>Fast Setup</strong></a></p>
 
 <table>
   <tr>
