@@ -42,4 +42,5 @@ Vorlage pro Tabellenzeile:
 ## Arbeitsweise
 
 - Änderungen an `README.md` vornehmen, prüfen (Sortierung, Bild links / Name+Beschreibung+Links rechts), committen und auf `main` pushen.
+- Commit-Nachrichten immer mit echten Umlauten schreiben (ä, ö, ü, ß – nicht ae/oe/ue/ss), z. B. „Zurück zu …“, „Überschrift“, „größer“.
 - Fehlendes (z. B. noch keine Programme/Kategorien genannt) nicht ausdenken, sondern beim Nutzer nachfragen oder als offen kennzeichnen.
