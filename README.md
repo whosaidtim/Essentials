@@ -2,6 +2,8 @@
 
 Meine persönliche Software-Sammlung.
 
+**[Fast Setup](FASTSETUP.md)**
+
 ## Programme
 
 <img src="https://argustask.com/assets/preview-en-dark.png" alt="Argus" width="480">
@@ -24,9 +26,3 @@ Installiert und aktualisiert alle Programme auf einmal – ohne Toolbars oder R�
 
 **Webseite:**
 [ninite.com](https://ninite.com/)
-
----
-
-# Fast Setup
-
-*Noch keine Einträge vorhanden. Kategorien (z. B. PC, MacBook, Android) werden erst angelegt, wenn wirklich Inhalte eingetragen werden.*
