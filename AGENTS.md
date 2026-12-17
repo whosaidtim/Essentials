@@ -15,10 +15,10 @@ Programme nie als freie Listen-/Fließtext-Aufzählung schreiben, sondern als Ta
 
 | Programm | Links |
 | --- | --- |
-| **Name des Programms**<br>Kurzbeschreibung auf Deutsch, direkt darunter in normaler Schrift | Link zum Programm<br>ggf. Link zu Docs / Installationshinweisen / etc. |
+| ![Name des Programms](Bild-URL)<br><br>**Name des Programms**<br>Kurzbeschreibung auf Deutsch, direkt darunter in normaler Schrift | Link zum Programm<br><br>ggf. Link zu Docs / Installationshinweisen / etc. |
 
-- 1. Spalte: Programmname **fettgedruckt**, darunter (per `<br>`) eine kurze deutsche Kurzbeschreibung in normaler Schrift.
-- 2. Spalte: Link zum Programm, darunter ggf. weitere Links (Docs, Installationshinweise etc.), jeweils per `<br>` getrennt.
+- 1. Spalte: Bild des Programms (z. B. Vorschaubild/Screenshot von der verlinkten Seite, idealerweise per Web-Recherche verifiziert), danach Programmname **fettgedruckt**, darunter (per `<br>`) eine kurze deutsche Kurzbeschreibung in normaler Schrift.
+- 2. Spalte: Link zum Programm, darunter ggf. weitere Links (Docs, Installationshinweise etc.). Zwischen den Links immer **1 Zeile leer lassen** (per `<br><br>` trennen), damit es übersichtlicher wirkt.
 - Einträge alphabetisch (ABC) nach Programmname sortieren, Groß-/Kleinschreibung ignorieren.
 - Keine erfundenen Links oder Beschreibungen: nur eintragen, was der Nutzer vorgibt, bzw. was per Web-Recherche verifiziert wurde.
 

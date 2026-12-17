@@ -6,7 +6,7 @@ Meine persönliche Software-Sammlung.
 
 | Programm | Links |
 | --- | --- |
-| **Argus**<br>Schneller, moderner und informativer Task-Manager für Windows (Open Source), kann den Windows-Task-Manager ersetzen | [argustask.com/de](https://argustask.com/de/)<br>[Download (Installationspaket & portable Version)](https://argustask.com/de/download/) |
+| ![Argus](https://argustask.com/assets/preview-en-dark.png)<br><br>**Argus**<br>Schneller, moderner und informativer Task-Manager für Windows (Open Source), kann den Windows-Task-Manager ersetzen | [argustask.com/de](https://argustask.com/de/)<br><br>[Download (Installationspaket & portable Version)](https://argustask.com/de/download/) |
 
 # Fast Setup
 
