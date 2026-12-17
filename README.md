@@ -2,8 +2,6 @@
 
 ## ⚡ <a href="FASTSETUP.md" style="text-decoration:none;color:inherit">Fast Setup</a>
 
-## Programme
-
 <table>
   <tr>
     <th>Bild</th>
