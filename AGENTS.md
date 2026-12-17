@@ -8,7 +8,7 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
 2. „Fast Setup“ in eigener Datei `FASTSETUP.md` (mit H1-Überschrift „Fast Setup“)
    - In der `README.md` direkt unter dem H1-Titel und direkt über der Programm-Tabelle verlinken – **nicht als Überschrift** (H2 erzeugt eine hässliche Unterstreichungslinie), sondern als fettgedruckter Absatz: `<p>⚡ <a href="FASTSETUP.md"><strong>Fast Setup</strong></a></p>`, danach **1 Zeile Abstand** (eine Leerzeile) zur Tabelle. Nicht als Abschnitt in der README führen. (Hinweis: GitHub entfernt Größenangaben wie `<big>`/`font-size` beim Rendern – geprüft per Markdown-API; ein Absatz lässt sich auf GitHub daher nicht größer machen, nur fett.)
    - In der `FASTSETUP.md` oben zurück zur `README.md` verlinken (`[← Zurück zu Essentials](README.md)`)
-   - Darunter H2-Überschriften pro Kategorie (z. B. `PC`, `MacBook`, `Android` oder andere sinnvolle Kategorien)
+   - Darunter H2-Überschriften pro Kategorie (z. B. `PC`, `MacBook`, `Android` oder andere sinnvolle Kategorien) – Einträge dort in **identischer Tabellenformatierung wie in der `README.md`** (Bild links, Inhalt rechts, `valign="top"`)
    - Kategorien erst anlegen/befüllen, wenn dort wirklich Inhalte eingetragen werden
 
 ## Software-Aufzählungen: Tabelle, Bild links / Inhalt rechts
