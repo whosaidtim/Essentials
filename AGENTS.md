@@ -15,7 +15,7 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
 
 Programme als **Tabelle mit 2 Spalten** schreiben (ein Programm pro Tabellenzeile, alphabetisch von oben nach unten) – keine freien Blöcke nur mit Trennlinie (`---`). Die Tabelle als HTML-`<table>` schreiben, damit beide Zellen per `valign="top"` **oben ausgerichtet** sind (die rechte Spalte mit Name/Beschreibung/Links steht oben, nicht mittig). Pro Zeile:
 
-- **Linke Spalte (Bild, halbe Breite):** das normale, unveränderte Vorschaubild/Screenshot des Programms von der verlinkten Seite (per Web-Recherche verifiziert – **kein Zuschneiden, keine Letterbox, keine Bearbeitung**), mit `width="100%"` eingebettet, sodass es die halbe Tabellenbreite füllt.
+- **Linke Spalte (Bild, halbe Breite):** Vorschaubild/Screenshot des Programms von der verlinkten Seite (per Web-Recherche verifiziert – **kein Zuschneiden, keine Letterbox**, der komplette Bildinhalt bleibt erhalten), mit leichtem **Border Radius** (abgerundeten Ecken) versehen und mit `width="100%"` eingebettet, sodass es die halbe Tabellenbreite füllt. Da GitHub `border-radius` im `style`-Attribut entfernt (per Markdown-API geprüft), die Abrundung direkt in der Bilddatei machen: Bild lokal laden, Ecken mit leichtem Radius (ca. 1–2 % der Bildbreite) transparent machen und als `assets/<programm>-rounded.png` im Repo speichern und von dort einbetten.
 - **Rechte Spalte (Inhalt):** Programmname **fettgedruckt**, darunter eine kurze deutsche Kurzbeschreibung in normaler Schrift, danach die Links zum Programm (Programm selbst, ggf. Docs / Installationshinweise / Download etc.) – per `<br>` trennen.
 
 Vorlage pro Tabellenzeile:
@@ -27,7 +27,7 @@ Vorlage pro Tabellenzeile:
     <th>Programm</th>
   </tr>
   <tr>
-    <td valign="top" width="50%"><img src="Bild-URL" alt="Name des Programms" width="100%"></td>
+    <td valign="top" width="50%"><img src="assets/name-des-programms-rounded.png" alt="Name des Programms" width="100%"></td>
     <td valign="top" width="50%"><strong>Name des Programms</strong><br>Kurzbeschreibung auf Deutsch in einem Satz, normale Schrift<br><br><strong>Webseite:</strong><br><a href="URL">Linktext</a><br><br><strong>Download:</strong><br><a href="URL">Linktext</a></td>
   </tr>
 </table>
