@@ -13,14 +13,14 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
 
 **1 Programm = 1 Spalte**, das nächste Programm steht rechts daneben (also max. 2 Programme pro Zeile, alphabetisch von links nach rechts und oben nach unten gefüllt). In Markdown als Tabelle mit 2 Spalten umsetzen. Innerhalb jeder Zelle gilt diese Reihenfolge von oben nach unten:
 
-1. Bild des Programms (z. B. Vorschaubild/Screenshot von der verlinkten Seite, idealerweise per Web-Recherche verifiziert) – **alle Bilder gleich groß** mit fester Breite `width="480"` per `<img>`-Tag einbetten und mit der Original-Bild-URL verlinken (`<a href="...">`), sodass ein Klick auf das Bild die große Vorschau öffnet
+1. Bild des Programms (z. B. Vorschaubild/Screenshot von der verlinkten Seite, per Web-Recherche verifiziert) – **alle Bilder exakt gleich groß**: Quellbild lokal auf 16:9 zuschneiden (Mitte), als `assets/<programm>-thumb.png` mit 480×270 px speichern und als `assets/<programm>-large.png` mit 1200×675 px für die Großansicht. Im `<img>`-Tag `width="480" height="270"` setzen und per `<a href="assets/<programm>-large.png">` verlinken, sodass ein Klick die große Vorschau öffnet. (Nur gleiche Breite setzen reicht nicht – unterschiedliche Seitenverhältnisse machen die Vorschauen sonst verschieden hoch.)
 2. Programmname **fettgedruckt**, darunter eine kurze deutsche Kurzbeschreibung in normaler Schrift
 3. Links zum Programm (Programm selbst, ggf. Docs / Installationshinweise / Download etc.)
 
 Vorlage pro Zelle (in der Tabelle per `<br>` trennen):
 
 ```markdown
-<a href="Bild-URL (große Vorschau)"><img src="Bild-URL" alt="Name des Programms" width="480"></a><br><br>**Name des Programms**<br>Kurzbeschreibung auf Deutsch in einem Satz, normale Schrift<br><br>**Webseite:**<br>[Linktext](URL)<br><br>**Download:**<br>[Linktext](URL)
+<a href="assets/name-des-programms-large.png"><img src="assets/name-des-programms-thumb.png" alt="Name des Programms" width="480" height="270"></a><br><br>**Name des Programms**<br>Kurzbeschreibung auf Deutsch in einem Satz, normale Schrift<br><br>**Webseite:**<br>[Linktext](URL)<br><br>**Download:**<br>[Linktext](URL)
 ```
 
 - Jeder Link bekommt eine kurze **fettgedruckte Beschreibung von 1–3 Wörtern**, was das für ein Link ist (z. B. **Webseite:**, **Download:**, **Handbuch:**, **GitHub:**), gefolgt vom eigentlichen Link.
