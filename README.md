@@ -16,6 +16,10 @@
     <td valign="top" width="50%"><strong>Ninite</strong><br>Installiert und aktualisiert alle Programme auf einmal – ohne Toolbars oder Rückfragen<br><br><strong>Webseite:</strong><br><a href="https://ninite.com/">ninite.com</a></td>
   </tr>
   <tr>
+    <td valign="top" width="50%"><img src="assets/prism-rounded.png" alt="Prism" width="100%"></td>
+    <td valign="top" width="50%"><strong>Prism</strong><br>Schneller, kostenloser Open-Source-Downloadmanager für Windows, macOS und Linux – bis zu 32 Verbindungen pro Datei, mit Browser-Integration und Video-Downloads<br><br><strong>Webseite:</strong><br><a href="https://prismdl.site/">prismdl.site</a><br><br><strong>GitHub:</strong><br><a href="https://github.com/FortoGraphy/prism-download-manager">github.com/FortoGraphy/prism-download-manager</a></td>
+  </tr>
+  <tr>
     <td valign="top" width="50%"><img src="assets/win11debloat-rounded.png" alt="Win11Debloat" width="100%"></td>
     <td valign="top" width="50%"><strong>Win11Debloat</strong><br>Leichtgewichtiges PowerShell-Skript, das vorinstallierte Apps entfernt, Telemetrie deaktiviert und Windows 10/11 entschlackt und anpasst<br><br><strong>GitHub:</strong><br><a href="https://github.com/raphire/win11debloat">github.com/raphire/win11debloat</a></td>
   </tr>
