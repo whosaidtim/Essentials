@@ -9,20 +9,38 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
    - Darunter H2-Überschriften pro Kategorie (z. B. `PC`, `MacBook`, `Android` oder andere sinnvolle Kategorien)
    - Kategorien erst anlegen/befüllen, wenn dort wirklich Inhalte eingetragen werden
 
-## Software-Aufzählungen: immer Spalten-Design
+## Software-Aufzählungen: immer 1-Spalten-Design
 
-Programme nie als freie Listen-/Fließtext-Aufzählung schreiben, sondern als Tabelle mit 2 Spalten:
+Programme **nicht** als Tabelle und nicht mit extra Link-Spalte schreiben, sondern vertikal in einer Spalte, in dieser Reihenfolge:
 
-| Programm | Links |
-| --- | --- |
-| ![Name des Programms](Bild-URL)<br><br>**Name des Programms**<br>Kurzbeschreibung auf Deutsch, direkt darunter in normaler Schrift | Link zum Programm<br><br>ggf. Link zu Docs / Installationshinweisen / etc. |
+1. Bild des Programms (z. B. Vorschaubild/Screenshot von der verlinkten Seite, idealerweise per Web-Recherche verifiziert)
+2. Programmname **fettgedruckt**, darunter eine kurze deutsche Kurzbeschreibung in normaler Schrift
+3. Links zum Programm (Programm selbst, ggf. Docs / Installationshinweise / Download etc.)
 
-- 1. Spalte: Bild des Programms (z. B. Vorschaubild/Screenshot von der verlinkten Seite, idealerweise per Web-Recherche verifiziert), danach Programmname **fettgedruckt**, darunter (per `<br>`) eine kurze deutsche Kurzbeschreibung in normaler Schrift.
-- 2. Spalte: Link zum Programm, darunter ggf. weitere Links (Docs, Installationshinweise etc.). Zwischen den Links immer **1 Zeile leer lassen** (per `<br><br>` trennen), damit es übersichtlicher wirkt.
+Vorlage pro Programm:
+
+```markdown
+![Name des Programms](Bild-URL)
+
+**Name des Programms**
+Kurzbeschreibung auf Deutsch in einem Satz, normale Schrift
+
+**Webseite:**
+[Linktext](URL)
+
+**Download:**
+[Linktext](URL)
+
+---
+```
+
+- Jeder Link bekommt eine kurze **fettgedruckte Beschreibung von 1–3 Wörtern**, was das für ein Link ist (z. B. **Webseite:**, **Download:**, **Handbuch:**, **GitHub:**), gefolgt vom eigentlichen Link in der nächsten Zeile.
+- Zwischen den Links immer **1 Zeile leer lassen**, damit es übersichtlicher wirkt.
+- Nach jedem Programm eine Trennlinie (`---`) setzen, damit die Einträge klar getrennt sind.
 - Einträge alphabetisch (ABC) nach Programmname sortieren, Groß-/Kleinschreibung ignorieren.
-- Keine erfundenen Links oder Beschreibungen: nur eintragen, was der Nutzer vorgibt, bzw. was per Web-Recherche verifiziert wurde.
+- Keine erfundenen Links, Bilder oder Beschreibungen: nur eintragen, was der Nutzer vorgibt, bzw. was per Web-Recherche verifiziert wurde.
 
 ## Arbeitsweise
 
-- Änderungen an `README.md` vornehmen, prüfen (Sortierung, Tabellen-Syntax), committen und auf `main` pushen.
+- Änderungen an `README.md` vornehmen, prüfen (Sortierung, Reihenfolge Bild → Name/Beschreibung → Links), committen und auf `main` pushen.
 - Fehlendes (z. B. noch keine Programme/Kategorien genannt) nicht ausdenken, sondern beim Nutzer nachfragen oder als offen kennzeichnen.
