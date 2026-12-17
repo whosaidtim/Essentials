@@ -13,17 +13,24 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
 
 ## Software-Aufzählungen: Tabelle, Bild links / Inhalt rechts
 
-Programme als **Tabelle mit 2 Spalten** schreiben (ein Programm pro Tabellenzeile, alphabetisch von oben nach unten) – keine freien Blöcke nur mit Trennlinie (`---`). Pro Zeile:
+Programme als **Tabelle mit 2 Spalten** schreiben (ein Programm pro Tabellenzeile, alphabetisch von oben nach unten) – keine freien Blöcke nur mit Trennlinie (`---`). Die Tabelle als HTML-`<table>` schreiben, damit beide Zellen per `valign="top"` **oben ausgerichtet** sind (die rechte Spalte mit Name/Beschreibung/Links steht oben, nicht mittig). Pro Zeile:
 
 - **Linke Spalte (Bild, halbe Breite):** das normale, unveränderte Vorschaubild/Screenshot des Programms von der verlinkten Seite (per Web-Recherche verifiziert – **kein Zuschneiden, keine Letterbox, keine Bearbeitung**), mit `width="100%"` eingebettet, sodass es die halbe Tabellenbreite füllt.
 - **Rechte Spalte (Inhalt):** Programmname **fettgedruckt**, darunter eine kurze deutsche Kurzbeschreibung in normaler Schrift, danach die Links zum Programm (Programm selbst, ggf. Docs / Installationshinweise / Download etc.) – per `<br>` trennen.
 
 Vorlage pro Tabellenzeile:
 
-```markdown
-| Bild | Programm |
-| --- | --- |
-| <img src="Bild-URL" alt="Name des Programms" width="100%"> | **Name des Programms**<br>Kurzbeschreibung auf Deutsch in einem Satz, normale Schrift<br><br>**Webseite:**<br>[Linktext](URL)<br><br>**Download:**<br>[Linktext](URL) |
+```html
+<table>
+  <tr>
+    <th>Bild</th>
+    <th>Programm</th>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><img src="Bild-URL" alt="Name des Programms" width="100%"></td>
+    <td valign="top" width="50%"><strong>Name des Programms</strong><br>Kurzbeschreibung auf Deutsch in einem Satz, normale Schrift<br><br><strong>Webseite:</strong><br><a href="URL">Linktext</a><br><br><strong>Download:</strong><br><a href="URL">Linktext</a></td>
+  </tr>
+</table>
 ```
 
 - **Bilder unverändert lassen:** Keine feste Höhe angeben – das Seitenverhältnis und der komplette Bildinhalt bleiben erhalten (unterschiedliche Höhen je Programm sind dabei in Ordnung). Die Breite kommt aus der halben Tabellenspalte (`width="100%"` in der linken Spalte).
