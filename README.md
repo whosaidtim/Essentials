@@ -4,18 +4,8 @@ Meine persönliche Software-Sammlung.
 
 ## Programme
 
-![Argus](https://argustask.com/assets/preview-en-dark.png)
-
-**Argus**
-Schneller, moderner und informativer Task-Manager für Windows (Open Source), kann den Windows-Task-Manager ersetzen
-
-**Webseite:**
-[argustask.com/de](https://argustask.com/de/)
-
-**Download:**
-[Installationspaket & portable Version](https://argustask.com/de/download/)
-
----
+| ![Argus](https://argustask.com/assets/preview-en-dark.png)<br><br>**Argus**<br>Schneller, moderner und informativer Task-Manager für Windows (Open Source), kann den Windows-Task-Manager ersetzen<br><br>**Webseite:**<br>[argustask.com/de](https://argustask.com/de/)<br><br>**Download:**<br>[Installationspaket & portable Version](https://argustask.com/de/download/) | ![Ninite](https://ninite.com/static/img/screenshot-d19f898aea36be8dcd93c3af7de4abb0.png)<br><br>**Ninite**<br>Installiert und aktualisiert alle Programme auf einmal – ohne Toolbars oder Rückfragen<br><br>**Webseite:**<br>[ninite.com](https://ninite.com/) |
+| --- | --- |
 
 # Fast Setup
 
