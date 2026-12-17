@@ -6,7 +6,7 @@ Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software
 
 1. `README.md` hat nur die H1-Überschrift „Essentials“ (kein weiterer Einleitungstext darunter, keine „Programme“-Überschrift)
 2. „Fast Setup“ in eigener Datei `FASTSETUP.md` (mit H1-Überschrift „Fast Setup“)
-   - In der `README.md` direkt unter dem H1-Titel und direkt über der Programm-Tabelle verlinken: `## ⚡ <a href="FASTSETUP.md" style="text-decoration:none;color:inherit">Fast Setup</a>`, danach **1 Zeile Abstand** (eine Leerzeile) zur Tabelle. Nicht als Abschnitt in der README führen.
+   - In der `README.md` direkt unter dem H1-Titel und direkt über der Programm-Tabelle verlinken – **nicht als Überschrift** (H2 erzeugt eine hässliche Unterstreichungslinie), sondern als größerer Absatz: `<p><big>⚡ <a href="FASTSETUP.md"><strong>Fast Setup</strong></a></big></p>`, danach **1 Zeile Abstand** (eine Leerzeile) zur Tabelle. Nicht als Abschnitt in der README führen.
    - In der `FASTSETUP.md` oben zurück zur `README.md` verlinken (`[← Zurück zu Essentials](README.md)`)
    - Darunter H2-Überschriften pro Kategorie (z. B. `PC`, `MacBook`, `Android` oder andere sinnvolle Kategorien)
    - Kategorien erst anlegen/befüllen, wenn dort wirklich Inhalte eingetragen werden
