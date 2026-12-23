@@ -12,6 +12,14 @@
     <td valign="top" width="50%"><strong>Argus</strong><br>Schneller, moderner und informativer Task-Manager für Windows (Open Source), kann den Windows-Task-Manager ersetzen<br><br><strong>Webseite:</strong><br><a href="https://argustask.com/de/">argustask.com/de</a><br><br><strong>Download:</strong><br><a href="https://argustask.com/de/download/">Installationspaket &amp; portable Version</a></td>
   </tr>
   <tr>
+    <td valign="top" width="50%"><img src="assets/bcuninstaller-rounded.png" alt="Bulk Crap Uninstaller" width="100%"></td>
+    <td valign="top" width="50%"><strong>Bulk Crap Uninstaller (BCUninstaller)</strong><br>Deinstalliert schnell große Mengen unerwünschter Programme, findet auch portable und versteckte Apps und räumt Überreste auf<br><br><strong>Webseite:</strong><br><a href="https://www.bcuninstaller.com/">bcuninstaller.com</a><br><br><strong>GitHub:</strong><br><a href="https://github.com/BCUninstaller/Bulk-Crap-Uninstaller">github.com/BCUninstaller/Bulk-Crap-Uninstaller</a></td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><img src="assets/defendercontrol-rounded.png" alt="DefenderControl" width="100%"></td>
+    <td valign="top" width="50%"><strong>DefenderControl</strong><br>Deaktiviert Microsoft Defender unter Windows komplett per Klick – zum Ein- und Ausschalten, z.&nbsp;B. wenn ein anderes Antivirenprogramm läuft<br><br><strong>Webseite:</strong><br><a href="https://www.sordum.org/9480/defender-control-v2-1/">sordum.org – Defender Control</a><br><br><strong>GitHub:</strong><br><a href="https://github.com/pgkt04/defender-control">github.com/pgkt04/defender-control</a></td>
+  </tr>
+  <tr>
     <td valign="top" width="50%"><img src="assets/ninite-rounded.png" alt="Ninite" width="100%"></td>
     <td valign="top" width="50%"><strong>Ninite</strong><br>Installiert und aktualisiert alle Programme auf einmal – ohne Toolbars oder Rückfragen<br><br><strong>Webseite:</strong><br><a href="https://ninite.com/">ninite.com</a></td>
   </tr>
@@ -34,5 +42,9 @@
   <tr>
     <td valign="top" width="50%"><img src="assets/win11debloat-rounded.png" alt="Win11Debloat" width="100%"></td>
     <td valign="top" width="50%"><strong>Win11Debloat</strong><br>Leichtgewichtiges PowerShell-Skript, das vorinstallierte Apps entfernt, Telemetrie deaktiviert und Windows 10/11 entschlackt und anpasst<br><br><strong>GitHub:</strong><br><a href="https://github.com/raphire/win11debloat">github.com/raphire/win11debloat</a></td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%"><img src="assets/winaerotweaker-rounded.png" alt="Winaero Tweaker" width="100%"></td>
+    <td valign="top" width="50%"><strong>Winaero Tweaker</strong><br>All-in-one-Tool zum Feinjustieren von Windows 7–11 – dutzende Tweaks für Datenschutz, Oberfläche, Kontextmenüs und mehr, ohne Telemetrie<br><br><strong>Webseite:</strong><br><a href="https://winaerotweaker.com/">winaerotweaker.com</a></td>
   </tr>
 </table>
