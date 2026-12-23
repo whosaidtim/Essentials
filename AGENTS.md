@@ -1,6 +1,6 @@
 # AGENTS.md – Regeln für dieses Repo
 
-Repo: private GitHub-Repo `whosaidtim/Essentials` für die persönliche Software-Sammlung „Essentials“. Hauptdatei ist `README.md`.
+Repo: öffentliches GitHub-Repo `whosaidtim/Essentials` für die persönliche Software-Sammlung „Essentials“. Hauptdatei ist `README.md`.
 
 ## README.md – Aufbau
 
